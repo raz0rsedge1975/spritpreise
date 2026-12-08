@@ -12,6 +12,7 @@
   .latest { background: #fff; border: 1px solid #ddd; border-radius: 6px; padding: 1em; margin: 1em 0; }
   .latest table { width: 100%; border-collapse: collapse; }
   .latest td { padding: 0.4em 0.6em; border-bottom: 1px solid #eee; }
+  .note { color: #888; font-style: italic; margin: 0.3em 0 0.5em; }
   .price { font-weight: bold; font-family: monospace; }
   footer { color: #888; font-size: 0.85em; margin-top: 2em; }
   a { color: #0366d6; }
@@ -19,13 +20,12 @@
 </head>
 <body>
 <h1>🛢️ Spritpreise Shell Dessau-Roßlau (Kiefernweg)</h1>
-<div class="sub">Source: Tankerkönig · Stand: 08.12.2026 13:10</div>
+<div class="sub">Quelle: Tankerkönig · Stand: 08.12.2026 19:54</div>
 
-<img src="latest.png" alt="Preisverlauf">
+<img src="latest.png?v=1796756040" alt="Preisverlauf">
 
 <div class="latest">
-  <strong>Heute (2026-12-08)</strong>
-  
+  <strong>Heute (08.12.2026)</strong>
   <table>
     <tr><td>E10 vormittag</td><td class="price">1.769 €</td></tr>
     <tr><td>E10 nachmittag</td><td class="price">2.089 €</td></tr>
@@ -35,19 +35,20 @@
 </div>
 
 <div class="latest">
-  <strong>Gestern (2026-12-03)</strong>
+  <strong>Gestern (07.12.2026)</strong>
+  <div class="note">Keine Messung gestern (letzte Messung: 03.12.2026).</div>
   <table>
-    <tr><td>E10 vormittag</td><td class="price">1.779 €</td></tr>
-    <tr><td>E10 nachmittag</td><td class="price">2.109 €</td></tr>
-    <tr><td>Diesel vormittag</td><td class="price">2.079 €</td></tr>
-    <tr><td>Diesel nachmittag</td><td class="price">2.309 €</td></tr>
+    <tr><td>E10 vormittag</td><td class="price">— €</td></tr>
+    <tr><td>E10 nachmittag</td><td class="price">— €</td></tr>
+    <tr><td>Diesel vormittag</td><td class="price">— €</td></tr>
+    <tr><td>Diesel nachmittag</td><td class="price">— €</td></tr>
   </table>
 </div>
 
 <p>📊 <a href="latest.json">latest.json</a> — Maschinenlesbare Daten</p>
 
 <footer>
-Daten werden 2x täglich (09:00 + 12:10) per Cron aktualisiert.<br>
+Preise werden 2x täglich (ca. 09:00 + 12:10) abgefragt.<br>
 Datenquelle: <a href="https://www.tankerkoenig.de">Tankerkönig</a> via <a href="https://creativecommons.tankerkoenig.de">creativecommons.tankerkoenig.de</a> — Originaldaten der <a href="https://www.bundeskartellamt.de/DE/Aufgaben/Marktbeobachtung/Markttransparenzstelle-Kraftstoffe/markttransparenzstelle-kraftstoffe_node.html">Markttransparenzstelle für Kraftstoffe (MTS-K)</a> beim Bundeskartellamt.<br>
 Lizenz: <a href="https://creativecommons.org/licenses/by/4.0/deed.de">CC BY 4.0</a>
 </footer>
