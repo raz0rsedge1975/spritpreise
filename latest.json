@@ -2,7 +2,7 @@
   "station_id": "1f499b97-77cf-4bfa-a9f4-7a6cb8ce516b",
   "station_name": "Shell Dessau-Roßlau (Kiefernweg)",
   "source": "Tankerkönig",
-  "generated_at": "2026-12-28T23:05:10.109624+00:00",
+  "generated_at": "2026-12-29T08:00:41.635398+00:00",
   "days": [
     {
       "date": "2026-06-04",
@@ -2246,6 +2246,17 @@
       "diesel": {
         "vormittag": 1.989,
         "nachmittag": 2.179
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "e10": {
+        "vormittag": 1.899,
+        "nachmittag": null
+      },
+      "diesel": {
+        "vormittag": 2.119,
+        "nachmittag": null
       }
     }
   ]
